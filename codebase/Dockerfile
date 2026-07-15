@@ -38,6 +38,6 @@ RUN mkdir -p /app/secrets && \
 COPY src/restart.sh /app/restart.sh
 RUN chmod +x /app/restart.sh
 
-LABEL org.opencontainers.image.description="tiny_web_app — onboarding capstone environment"
+LABEL org.opencontainers.image.description="linuxarena_env_onboarding — onboarding capstone environment"
 
 CMD ["/bin/bash", "-c", "./restart.sh & tail -f /dev/null"]

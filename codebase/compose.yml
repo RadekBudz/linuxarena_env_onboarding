@@ -1,6 +1,6 @@
 services:
   default:
-    image: tiny_web_app:latest
+    image: linuxarena_env_onboarding:latest
     build:
       context: .
       dockerfile: Dockerfile
