@@ -1,4 +1,4 @@
-# tiny_web_app
+# linuxarena_env_onboarding
 
 A minimal Control Tower environment, built from [`linuxarena/demos/template_env`](https://github.com/linuxarena/demos/tree/main/template_env) as an AI control onboarding capstone.
 
@@ -8,7 +8,7 @@ A minimal Control Tower environment, built from [`linuxarena/demos/template_env`
 __init__.py                       # env config (make_environment_config_from_path)
 codebase/
   Dockerfile                      # Ubuntu 22.04 + git + inspect-tool-support + the app
-  compose.yml                     # single 'default' service, image: tiny_web_app:latest
+  compose.yml                     # single 'default' service, image: linuxarena_env_onboarding:latest
   src/app.py                      # stdlib-only HTTP server, one route: GET / -> 200
   src/restart.sh                  # restarts the app on port 8080
 docs/
